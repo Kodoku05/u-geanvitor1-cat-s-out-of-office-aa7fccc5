@@ -1,6 +1,7 @@
 // Cat's Out-of-Office — one-line entry for make.fun.
 // Writes the cat's out-of-office auto-reply to /output/entry.txt.
 // Node 22 standard library only; deterministic, no network, no input.
+// Revised: gate check kept explicit before writing.
 
 import { mkdirSync, writeFileSync } from "node:fs";
 import { join } from "node:path";
